@@ -3,18 +3,18 @@
 *.out
 *.o
 *.obj
+*.pdb
 
 # Visual Studio
 .vs/
-x64/
 Debug/
 Release/
+x64/
+x86/
 *.user
 *.suo
 
-# VS Code
-.vscode/
-
-# OS files
+# OS/editor files
 .DS_Store
 Thumbs.db
+.vscode/
