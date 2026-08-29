@@ -1,0 +1,20 @@
+# Compiled output
+*.exe
+*.out
+*.o
+*.obj
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
